@@ -1,0 +1,67 @@
+# =============================================================
+#  Java
+# =============================================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+*.log
+*.ctxt
+.mtj.tmp/
+hs_err_pid*
+replay_pid*
+
+# =============================================================
+#  IntelliJ IDEA
+# =============================================================
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/aws.xml
+.idea/httpRequests/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/gradle.xml
+.idea/libraries/
+.idea/modules/
+*.iws
+out/
+.idea_modules/
+
+# Manter os arquivos de config do projeto IDEA que são úteis
+# (modules.xml, misc.xml, vcs.xml, .gitignore → já commitados)
+
+# =============================================================
+#  Maven / Gradle
+# =============================================================
+target/
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# =============================================================
+#  Outros IDEs e SO
+# =============================================================
+.vscode/
+.eclipse/
+.classpath
+.project
+.settings/
+*.nbproject
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+.DS_Store
+Thumbs.db
