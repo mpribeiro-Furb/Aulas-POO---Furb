@@ -18,26 +18,18 @@ replay_pid*
 # =============================================================
 #  IntelliJ IDEA
 # =============================================================
-.idea/workspace.xml
-.idea/tasks.xml
-.idea/usage.statistics.xml
-.idea/dictionaries/
-.idea/shelf/
-.idea/aws.xml
-.idea/httpRequests/
-.idea/dataSources/
-.idea/dataSources.local.xml
-.idea/dynamic.xml
-.idea/uiDesigner.xml
-.idea/gradle.xml
-.idea/libraries/
-.idea/modules/
+.idea/
+*.iml
 *.iws
+*.ipr
 out/
 .idea_modules/
 
-# Manter os arquivos de config do projeto IDEA que são úteis
-# (modules.xml, misc.xml, vcs.xml, .gitignore → já commitados)
+# =============================================================
+#  Pasta src/ gerada na raiz pelo IntelliJ
+# (arquivos devem ficar em aulas/AulaXX/codigo/src/)
+# =============================================================
+/src/
 
 # =============================================================
 #  Maven / Gradle
