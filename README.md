@@ -88,7 +88,11 @@ paginaAtual: int
    git clone https://github.com/mpribeiro-Furb/POO-FURB.git
    ```
 
-2. Abra o IntelliJ IDEA e vá em `File > Open`, selecione a pasta da aula desejada (ex: `aulas/Aula03/codigo`).
+2. Abra o IntelliJ IDEA e vá em `File > Open`, selecione **a pasta `codigo/` da aula desejada**:
+   ```
+   aulas/Aula03/codigo   ← abra essa pasta, não a raiz do repositório
+   ```
+   > ⚠️ **Importante:** sempre abra a pasta `codigo/` de cada aula, nunca a raiz do repositório (`POO-FURB/`). Isso garante que os arquivos gerados pelo IntelliJ (`.idea/`, `*.iml`) fiquem dentro da pasta da aula e sejam ignorados pelo `.gitignore`.
 
 3. Execute a classe `Main.java`.
 
